@@ -12,7 +12,7 @@
 <rect x="23.5" y="25.0" width="3.5" height="13" fill="#22d3ee" opacity="0.85"/>
 <text x="32.5" y="31.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#22d3ee">MISSIONS</text>
 <text x="110.5" y="31.5" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#6b829e">BY STARS</text>
-<text x="818.5" y="31.5" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#6b829e">219 TOTAL</text>
+<text x="818.5" y="31.5" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#6b829e">218 TOTAL</text>
 <g class="fadeup" style="--i:0.00s">
 <a href="https://github.com/jontstaz/Automated-BSC-Buy-Sell-Token-Sniper" xlink:href="https://github.com/jontstaz/Automated-BSC-Buy-Sell-Token-Sniper" target="_blank">
 <rect x="14" y="64" width="812" height="38" rx="8" fill="#0d1420" opacity="0.55"/>
@@ -31,7 +31,7 @@
 <circle cx="60" cy="129.0" r="4" fill="#3178c6"/>
 <text x="74" y="131.0" font-size="13" font-weight="600" fill="#e8f1fb">AI-Docker-Compose-Generator</text>
 <text x="74" y="146.0" font-size="10.5" fill="#6b829e">Simply paste your Github Repo link and this app will generate a relevant…</text>
-<text x="810" y="131.5" text-anchor="end" font-size="12" font-weight="700" fill="#fbbf24" class="star">★ 72</text>
+<text x="810" y="131.5" text-anchor="end" font-size="12" font-weight="700" fill="#fbbf24" class="star">★ 71</text>
 <text x="810" y="146.0" text-anchor="end" font-size="9.5" fill="#6b829e">PUSH 2025</text>
 </a>
 </g>
